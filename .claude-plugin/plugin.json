@@ -1,0 +1,15 @@
+{
+  "name": "heedward-marking-self-check",
+  "displayName": "Heedward marking self-check",
+  "version": "0.2.0",
+  "description": "Fill in a marking self-check worksheet for one AI output feature in your codebase: EU AI Act Article 50(2) scope, what you rely on from your model vendor, whether C2PA metadata and watermarks survive your pipeline, how people can check origin, and each code of practice measure as met, gap or not checked. Leads with the result. Runs open-source checks on your machine and records what they return; draws no legal conclusions.",
+  "author": {
+    "name": "Heedward",
+    "url": "https://heedward.com"
+  },
+  "homepage": "https://heedward.com/marking-self-check",
+  "repository": "https://github.com/heedward/marking-self-check",
+  "keywords": ["eu-ai-act", "article-50", "c2pa", "watermarking", "content-provenance", "ai-generated-content"],
+  "documentationUrl": "https://github.com/heedward/marking-self-check#readme",
+  "privacyPolicyUrl": "https://heedward.com/privacy"
+}

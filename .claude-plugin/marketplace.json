@@ -1,0 +1,14 @@
+{
+  "name": "heedward",
+  "description": "Heedward's marking self-check: a worksheet and an agent skill that record whether the marking on AI-generated content survives a provider's pipeline (EU AI Act Article 50(2)).",
+  "owner": {
+    "name": "Heedward",
+    "url": "https://heedward.com"
+  },
+  "plugins": [
+    {
+      "name": "heedward-marking-self-check",
+      "source": "./"
+    }
+  ]
+}

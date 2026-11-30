@@ -1,0 +1,113 @@
+# Marking self-check
+
+A worksheet, a worked example and an agent skill for one question: **does the marking on
+your AI-generated content survive until people see it, and can you show what you rely on?**
+
+It is for companies that offer generative AI features (images, audio, video or text),
+including features built on another company's model. It checks an AI output feature
+against Article 50(2) of the EU AI Act, with Article 50(5) on how the information reaches
+people, using Section 1 of the Code of Practice on Transparency of AI-Generated Content
+(10 Jun 2026) as the checklist; the Commission's guidelines C(2026) 7702 final (5 Nov
+2026) are cited where they explain how Article 50 applies.
+
+*It records what was checked and what the tools returned. It is not legal advice and not a
+legal finding. Heedward does not certify and does not perform conformity assessment.*
+
+*Drafted with an AI agent. [At go-live: checked by Heedward's founders on (date).]*
+
+## What is here
+
+| Path | What it is |
+|---|---|
+| [`worksheet/worksheet.md`](worksheet/worksheet.md) | The worksheet. One copy per output feature. It starts with the result, then covers scope, the marks on your output and who applies them, whether they survive your pipeline, how people can check where the content came from, and each of the 12 measures of the code of practice that are not optional, as met, gap, not checked or not applicable |
+| [`worksheet/example-spike.md`](worksheet/example-spike.md) | A worked example, filled in with our own test of four image generators through five sharing routes (November 2026) |
+| [`skills/marking-self-check/`](skills/marking-self-check/SKILL.md) | An agent skill that has your coding agent fill in the worksheet from your codebase |
+| `.claude-plugin/`, `plugin.json`, `.agents/plugins/` | Plugin manifests, so that Claude, Codex and other agents can install the skill as a plugin |
+
+There is no software of ours in the package. For the checks it points to open-source
+tools: `c2pa-check`, `c2patool` and `markproof`.
+
+## Three ways to use it
+
+**1. With an agent that reads skills.** The skill is a folder with a `SKILL.md` in the
+open Agent Skills format. Install it as a plugin, or copy the folder.
+
+*[At go-live: each install line tried on the public repository.]*
+
+- *Claude Code:* in a session, run
+  `/plugin install heedward-marking-self-check --marketplace heedward/marking-self-check`.
+  The skill then runs as `heedward-marking-self-check:marking-self-check`.
+- *claude.ai and Cowork:* under Customize → Plugins, add the GitHub repository
+  `heedward/marking-self-check` as a marketplace and install the plugin from it.
+- *Codex:* run `codex plugin marketplace add heedward/marking-self-check`, then install
+  the plugin from the Plugins Directory.
+- *Many agents at once* (Cursor, GitHub Copilot, Gemini CLI, Cline, Windsurf and others):
+  `npx skills add heedward/marking-self-check`, with the open-source `skills` command-line
+  tool. That tool sends anonymous usage data unless you set `DISABLE_TELEMETRY=1`.
+
+Or copy the folder yourself:
+
+- *In one project, for Claude Code and Cline:* copy `skills/marking-self-check/` to
+  `.claude/skills/` in the project. Both read it from there.
+- *Claude Code, all projects:* copy it to `~/.claude/skills/`. If an earlier version is
+  there, replace it: Claude Code uses your own copy before a project's.
+- *Cline, all projects:* copy it to `~/.agents/skills/` or `~/.cline/skills/`; it then
+  shows under Customize → Skills → Installed. Cline also reads a project's
+  `.clinerules/skills/`, `.cline/skills/` and `.agents/skills/`. (Checked on Cline 4.1.27.)
+  In our test with a local model, Cline listed the skill but did not offer it to the model;
+  if the skill does not load, use way 2 below.
+- *Other agents that read `SKILL.md`:* put the folder where your agent looks for skills;
+  `.agents/skills/` is a common choice.
+
+Then ask in plain words, for example: *"Does the image we generate keep its C2PA when a
+user downloads it? Document it for Article 50."* The agent should load the skill by
+itself.
+
+**2. With any other agent.** Tell it: *"Read `skills/marking-self-check/SKILL.md` and
+follow it for our [feature]."* The file is plain instructions.
+
+**3. Without an agent.** Copy `worksheet/worksheet.md` and fill it in by hand. The worked
+example shows what a filled-in sheet looks like.
+
+## Which models
+
+Tested in Claude Code with Claude on 24 Nov 2026, two runs on an earlier draft of the
+skill: it loaded by itself and wrote the sheet without changing code. [Re-run on the final
+version before go-live.] With
+a small local model in Cline (five tries), it did not produce a sheet you could rely on. With
+too little context, the task drifted when Cline compacted it. With enough context and an
+explicit prompt, it filled in the form, but invented a commit hash, named the wrong company
+as the provider and decided the scope itself. It changed no code. Use a capable model, and
+check every line an agent drafted before you rely on the sheet.
+
+## What the skill does, and does not do
+
+It reads your code, runs open-source checks on your machine, and writes one file in your
+project: your copy of the worksheet. Tool output goes to a temporary folder. Every line it drafts is marked **[agent]** until you confirm it.
+
+It does not:
+
+- upload your files, code or outputs to any service itself. A vendor's online watermark
+  detector is explained, and you decide whether to use it. Your agent still sends what it
+  reads to its own model provider, as it does for any task; use a local model if that
+  matters;
+- change your code or settings, or add, remove or alter marks;
+- decide whether the law applies to you, or tell you that you comply. Unclear questions
+  are marked *for counsel*.
+
+## A second pair of eyes
+
+If you want an outside view of a filled-in sheet, send it to us, with anything
+confidential removed. We will review it free of charge, tell you what we would check next,
+and ask what the form is missing. Our review is not an audit, a certification, an assurance
+or legal advice; please do not cite it as a Heedward review of your compliance. *[How to send it, and how we handle what you send: set at
+go-live.]*
+
+## Keeping it current
+
+The worksheet and the skill carry the date and the versions of the texts they were written
+against. The skill keeps its own copy of the worksheet in
+`skills/marking-self-check/references/worksheet.md`, so it works when installed on its own;
+the two copies are kept the same.
+
+*Heedward, Sofia. Version 0.2 (draft), 30 November 2026.*

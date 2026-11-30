@@ -1,0 +1,20 @@
+{
+  "name": "heedward",
+  "interface": {
+    "displayName": "Heedward"
+  },
+  "plugins": [
+    {
+      "name": "heedward-marking-self-check",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
