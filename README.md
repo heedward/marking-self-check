@@ -13,7 +13,7 @@ people, using Section 1 of the Code of Practice on Transparency of AI-Generated 
 *It records what was checked and what the tools returned. It is not legal advice and not a
 legal finding. Heedward does not certify and does not perform conformity assessment.*
 
-*Drafted with an AI agent. [At go-live: checked by Heedward's founders on (date).]*
+*Drafted with an AI agent. Checked by Heedward's founders on 1 December 2026.*
 
 ## What is here
 
@@ -71,14 +71,11 @@ example shows what a filled-in sheet looks like.
 
 ## Which models
 
-Tested in Claude Code with Claude on 24 Nov 2026, two runs on an earlier draft of the
-skill: it loaded by itself and wrote the sheet without changing code. [Re-run on the final
-version before go-live.] With
-a small local model in Cline (five tries), it did not produce a sheet you could rely on. With
-too little context, the task drifted when Cline compacted it. With enough context and an
-explicit prompt, it filled in the form, but invented a commit hash, named the wrong company
-as the provider and decided the scope itself. It changed no code. Use a capable model, and
-check every line an agent drafted before you rely on the sheet.
+On 24 Nov 2026 we ran an earlier draft of the skill twice in Claude Code with Claude: it loaded by itself and wrote the sheet without changing code. On 30 Nov 2026 we ran version 0.2 four times in Claude Code with Claude Opus 5.5, on the text-summary feature of an open-source note-taking app, from its code only, with no output samples. The last run used the text published here; the earlier three used drafts of it. In every run, the only file it wrote was the sheet. With no output samples, these runs could not check whether marks survive the pipeline (section 3 of the sheet); for images, the worked example shows that part with our own test.
+
+With a small local model in Cline (five tries), it did not produce a sheet you could rely on. With too little context, the task drifted when Cline compacted it. With enough context and an explicit prompt, it filled in the form, but invented a commit hash, named the wrong company as the provider and decided the scope itself. It changed no code.
+
+Use a capable model, and check every line an agent drafted before you rely on the sheet.
 
 ## What the skill does, and does not do
 
@@ -100,8 +97,13 @@ It does not:
 If you want an outside view of a filled-in sheet, send it to us, with anything
 confidential removed. We will review it free of charge, tell you what we would check next,
 and ask what the form is missing. Our review is not an audit, a certification, an assurance
-or legal advice; please do not cite it as a Heedward review of your compliance. *[How to send it, and how we handle what you send: set at
-go-live.]*
+or legal advice; please do not cite it as a Heedward review of your compliance. Send it to hello@heedward.com. How we handle what you send is on our privacy page,
+heedward.com/privacy.
+
+## Licence
+
+- **The agent skill** (`skills/`) and the plugin manifests are under the MIT licence, in `LICENSE`. The skill keeps its own copy of the worksheet inside `skills/`, so that copy comes with the skill, under MIT.
+- **The worksheet and the worked example** (`worksheet/`) and this README are under CC BY 4.0, in `LICENSE-CC-BY-4.0`. You may share and adapt them for any purpose, including commercially, if you give appropriate credit to "Heedward", link to the licence and say whether you changed them.
 
 ## Keeping it current
 
@@ -110,4 +112,4 @@ against. The skill keeps its own copy of the worksheet in
 `skills/marking-self-check/references/worksheet.md`, so it works when installed on its own;
 the two copies are kept the same.
 
-*Heedward, Sofia. Version 0.2 (draft), 30 November 2026.*
+*Heedward, Sofia. Version 0.2, 30 November 2026.*

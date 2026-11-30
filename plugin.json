@@ -7,6 +7,7 @@
     "name": "Heedward",
     "url": "https://heedward.com"
   },
+  "license": "MIT AND CC-BY-4.0",
   "homepage": "https://heedward.com/marking-self-check",
   "repository": "https://github.com/heedward/marking-self-check",
   "keywords": ["eu-ai-act", "article-50", "c2pa", "watermarking", "content-provenance", "ai-generated-content"]

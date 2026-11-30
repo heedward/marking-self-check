@@ -26,9 +26,9 @@ and *G para. n* a paragraph of the Commission's guidelines.
 *These are technical readings of the files, not legal findings. "Not found" does not mean
 the content was not made with AI. They are not findings against any vendor.*
 
-*Drafted with an AI agent. [At go-live: checked by Heedward's founders on (date). The
-sources named here are files in our test repository: publish them with the package, or
-mark them as not published.]*
+*Drafted with an AI agent. Checked by Heedward's founders on 1 December 2026. The source
+files named here (CSVs, checker output, research notes) are in our test repository and are
+not published.*
 
 ---
 
