@@ -4,7 +4,7 @@
      who drafted it with which agent and model) is established for this copy alone.
      Never copy it from another filled-in sheet. -->
 
-**Worksheet version 0.2 (draft), 30 November 2026.** It checks one AI output feature against:
+**Worksheet version 0.2, 30 November 2026.** It checks one AI output feature against:
 
 - **the requirement:** Article 50(2) of the AI Act, Regulation (EU) 2024/1689, with
   Article 50(5) on how the information reaches people;
@@ -16,7 +16,7 @@ certain AI systems under Article 50*, C(2026) 7702 final, 5 November 2026, are n
 second checklist. They are cited, as *G para. n*, where they explain how Article 50
 applies. If any of these texts has changed since, the numbers here may no longer match.
 
-*Drafted with an AI agent. [At go-live: checked by Heedward's founders on (date).]*
+*Drafted with an AI agent. Checked by Heedward's founders on 30 November 2026.*
 
 ## Result
 
@@ -313,6 +313,7 @@ us, with anything confidential removed, and we will review it free of charge and
 you what we would check next. Tell us, too, what this form is missing. Our review is not
 an audit, a certification, an assurance or legal advice; please do not cite it as a
 Heedward review of your compliance.
-*[How to send it, and how we handle what you send: to be set at go-live.]*
+Send it to hello@heedward.com. How we handle what you send is on our privacy page,
+heedward.com/privacy.
 
-*Heedward, Sofia. Version 0.2 (draft), 30 November 2026.*
+*Heedward, Sofia. Version 0.2, 30 November 2026.*
