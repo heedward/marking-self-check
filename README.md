@@ -13,7 +13,7 @@ people, using Section 1 of the Code of Practice on Transparency of AI-Generated 
 *It records what was checked and what the tools returned. It is not legal advice and not a
 legal finding. Heedward does not certify and does not perform conformity assessment.*
 
-*Drafted with an AI agent. Checked by Heedward's founders on 30 November 2026.*
+*Drafted with an AI agent. Checked by Heedward's founders on 1 December 2026.*
 
 ## What is here
 

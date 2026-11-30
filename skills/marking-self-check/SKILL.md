@@ -191,4 +191,4 @@ Worksheet and skill version 0.2, 30 November 2026, written against the texts nam
 in [references/sources.md](references/sources.md). If either text has changed since, say so
 to the user.
 
-*Drafted with an AI agent. Checked by Heedward's founders on 30 November 2026.*
+*Drafted with an AI agent. Checked by Heedward's founders on 1 December 2026.*

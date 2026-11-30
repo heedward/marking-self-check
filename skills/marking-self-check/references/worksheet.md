@@ -16,7 +16,7 @@ certain AI systems under Article 50*, C(2026) 7702 final, 5 November 2026, are n
 second checklist. They are cited, as *G para. n*, where they explain how Article 50
 applies. If any of these texts has changed since, the numbers here may no longer match.
 
-*Drafted with an AI agent. Checked by Heedward's founders on 30 November 2026.*
+*Drafted with an AI agent. Checked by Heedward's founders on 1 December 2026.*
 
 ## Result
 
