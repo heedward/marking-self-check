@@ -235,7 +235,7 @@ removed, so those copies' results carry over; Gemini's Slack file was re-encoded
 checked on its own (12 Nov).
 Copilot's watermark could not be checked on any step.
 
-## A.3 One file, three verdicts
+## A.3 One file, two verdicts
 
 The Copilot image (`copilot-01.png`) shows why section 3 records the tool, its version
 and the trust list:
