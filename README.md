@@ -32,13 +32,11 @@ tools: `c2pa-check`, `c2patool` and `markproof`.
 **1. With an agent that reads skills.** The skill is a folder with a `SKILL.md` in the
 open Agent Skills format. Install it as a plugin, or copy the folder.
 
-*[At go-live: each install line tried on the public repository.]*
-
 - *Claude Code:* in a session, run
   `/plugin install heedward-marking-self-check --marketplace heedward/marking-self-check`.
   The skill then runs as `heedward-marking-self-check:marking-self-check`.
-- *claude.ai and Cowork:* under Customize → Plugins, add the GitHub repository
-  `heedward/marking-self-check` as a marketplace and install the plugin from it.
+- *claude.ai and Cowork:* on the Plugins page, add the GitHub repository
+  `heedward/marking-self-check` as a marketplace, then install the plugin from it.
 - *Codex:* run `codex plugin marketplace add heedward/marking-self-check`, then install
   the plugin from the Plugins Directory.
 - *Many agents at once* (Cursor, GitHub Copilot, Gemini CLI, Cline, Windsurf and others):
