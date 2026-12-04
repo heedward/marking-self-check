@@ -67,6 +67,49 @@ follow it for our [feature]."* The file is plain instructions.
 **3. Without an agent.** Copy `worksheet/worksheet.md` and fill it in by hand. The worked
 example shows what a filled-in sheet looks like.
 
+## Set-up for the checks
+
+The skill fills in the worksheet from your code without any tool. The checks on your output samples need `c2pa-check`. These are in section 3 of the sheet and test whether marks survive your pipeline. Without `c2pa-check`, the agent uses `c2patool` if you have it, or records the check as not run.
+
+The skill never installs a tool itself. You install each tool once, as below. The C2PA checks run offline, and nothing in the skill uploads your files.
+
+### `c2pa-check`
+
+`c2pa-check` is open source (MIT or Apache-2.0) and made by c2pa.design. The skill is tested on version 0.6.3, [published on 9 Nov 2026 as a GitHub release](https://github.com/c2pa-design/c2pa-check/releases/tag/v0.6.3). Each archive holds one file, the `c2pa-check` program.
+
+The SHA-256 checksums below are the ones in the release's SHA256SUMS file. We checked the macOS Apple silicon one ourselves on 4 Dec 2026.
+
+| Platform | File | SHA-256 |
+|---|---|---|
+| macOS, Apple silicon | `c2pa-check-aarch64-apple-darwin.tar.gz` | `ffb279e04f02fc4c5934248281f0cc4441e599f28712d3681514d4b60c7528c7` |
+| macOS, Intel | `c2pa-check-x86_64-apple-darwin.tar.gz` | `ef24d416121160274b15329e33429f908fb333f83e04ce0bd3b0038716b0848f` |
+| Linux, ARM | `c2pa-check-aarch64-unknown-linux-musl.tar.gz` | `6ce1a02e6e9c227293683b583f4198441a700778396dd9edcaef5253e863ca15` |
+| Linux, x86-64 | `c2pa-check-x86_64-unknown-linux-musl.tar.gz` | `a8f8b235f91a58aab869272609492b6b2f883e055c2aef9fd8983c6f88ba1fac` |
+| Windows, x86-64 | `c2pa-check-x86_64-pc-windows-msvc.zip` | `b7538ffc537017696921ecfb3048a53f195d827b6c7f1375fc70acbda2ba48d9` |
+
+On macOS and Linux, run the commands below. On Linux, use `sha256sum` in place of `shasum -a 256`.
+
+```bash
+F=c2pa-check-aarch64-apple-darwin.tar.gz   # your platform's file, from the table
+curl -LO "https://github.com/c2pa-design/c2pa-check/releases/download/v0.6.3/$F"
+shasum -a 256 "$F"                         # must match the table; if not, stop
+tar xzf "$F"                               # gives one file, c2pa-check
+mv c2pa-check /usr/local/bin/              # or any folder on your PATH
+c2pa-check --version                       # 0.6.3
+```
+
+On Windows, download the zip and check it against the table with `certutil -hashfile <file> SHA256`. Then unzip it and put the program on your PATH.
+
+### `markproof` (optional)
+
+`markproof` checks what a running endpoint returns. It is open source (Apache-2.0): [github.com/Tippel-AI/markproof](https://github.com/Tippel-AI/markproof). It had no release as of 24 Nov 2026, so we pin it to a commit; the commit hash fixes the exact source. It needs Python 3.11 or later and goes in its own virtual environment:
+
+```bash
+python3 -m venv ~/.markproof
+~/.markproof/bin/pip install "git+https://github.com/Tippel-AI/markproof@2966ded11e5ff8f69742ec9cc1e8a47fb0133741"
+export PATH="$HOME/.markproof/bin:$PATH"   # add to your shell profile, so the agent finds markproof
+```
+
 ## Which models
 
 On 24 Nov 2026 we ran an earlier draft of the skill twice in Claude Code with Claude: it loaded by itself and wrote the sheet without changing code. On 30 Nov 2026 we ran version 0.2 four times in Claude Code with Claude Opus 5.5, on the text-summary feature of an open-source note-taking app, from its code only, with no output samples. The last run used the text published here; the earlier three used drafts of it. In every run, the only file it wrote was the sheet. With no output samples, these runs could not check whether marks survive the pipeline (section 3 of the sheet); for images, the worked example shows that part with our own test.

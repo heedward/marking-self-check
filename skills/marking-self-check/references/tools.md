@@ -1,20 +1,20 @@
 # Tools for the checks
 
 All free, as of 24 November 2026. Check each tool's own page for changes. Run everything
-locally. Nothing in this file uploads the user's files.
+locally. Nothing in this file uploads the user's files, and nothing in it downloads or
+installs a tool: the user installs the tools once, as the README's "Set-up for the
+checks" says.
 
 ## Signed metadata: `c2pa-check`
 
 Open source (MIT or Apache-2.0), by c2pa.design: github.com/c2pa-design/c2pa-check.
 Tested on version 0.6.3.
 
-**Install**, with the user's OK (these download the tool):
-
-```bash
-brew install c2pa-design/tap/c2pa-check   # macOS or Linux
-cargo install c2pa-check                  # from source
-npx c2pa-check@0.6.3 --version            # no install; needs Node.js 18+
-```
+**Not installed?** Do not install it yourself, and do not run it through `npx`, which
+downloads it on every run. Ask the user to do the one-time set-up in the README ("Set-up
+for the checks"): version 0.6.3 from the project's GitHub release, with its checksum
+checked. Then confirm with `c2pa-check --version`. If the user would rather not install
+it, use `c2patool` if they have it, or record the check as not run.
 
 **Run offline.** `--offline` keeps it on the bundled trust list and stops its error
 reports; the environment variable stops them too:
@@ -72,15 +72,14 @@ every result. Do not reconcile different verdicts; record each.
 
 ## A live endpoint: `markproof`
 
-Open source (Apache-2.0): github.com/Tippel-AI/markproof. Unreleased as of 24 Nov 2026;
-installed from git into its own virtual environment, Python 3.11 or later:
+Open source (Apache-2.0): github.com/Tippel-AI/markproof. Unreleased as of 24 Nov 2026.
+Do not install it yourself. If the user has set it up (README, "Set-up for the checks"),
+run it from a temporary folder outside the project:
 
 ```bash
 MP="$(mktemp -d)"   # outside the project
-python3 -m venv "$MP/venv"
-"$MP/venv/bin/pip" install "git+https://github.com/Tippel-AI/markproof@2966ded11e5ff8f69742ec9cc1e8a47fb0133741"
-cd "$MP" && venv/bin/markproof init              # writes a starting markproof.yaml here
-venv/bin/markproof run --config markproof.yaml --report-dir "$MP/report"
+cd "$MP" && markproof init              # writes a starting markproof.yaml here
+markproof run --config markproof.yaml --report-dir "$MP/report"
 ```
 
 It calls the user's running endpoint as a user would and checks what arrives, including
