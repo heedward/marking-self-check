@@ -12,8 +12,8 @@ Tested on version 0.6.3.
 
 **Not installed?** Do not install it yourself, and do not run it through `npx`, which
 downloads it on every run. Ask the user to do the one-time set-up in the README ("Set-up
-for the checks"): version 0.6.3 from the project's GitHub release, with its checksum
-checked. Then confirm with `c2pa-check --version`. If the user would rather not install
+for the checks"): version 0.6.3, installed by them. Then confirm with
+`c2pa-check --version`. If the user would rather not install
 it, use `c2patool` if they have it, or record the check as not run.
 
 **Run offline.** `--offline` keeps it on the bundled trust list and stops its error
