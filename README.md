@@ -101,7 +101,7 @@ heedward.com/privacy.
 ## Licence
 
 - **The agent skill** (`skills/`) and the plugin manifests are under the MIT licence, in `LICENSE`. The skill keeps its own copy of the worksheet inside `skills/`, so that copy comes with the skill, under MIT.
-- **The worksheet and the worked example** (`worksheet/`) and this README are under CC BY 4.0, in `LICENSE-CC-BY-4.0`. You may share and adapt them for any purpose, including commercially, if you give appropriate credit to "Heedward", link to the licence and say whether you changed them.
+- **The worksheet and the worked example** (`worksheet/`) and this README are under CC BY 4.0, in `LICENSE-CC-BY-4.0.md`. You may share and adapt them for any purpose, including commercially, if you give appropriate credit to "Heedward", link to the licence and say whether you changed them.
 
 ## Keeping it current
 
