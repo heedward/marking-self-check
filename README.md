@@ -77,6 +77,8 @@ The skill never installs a tool itself. You install each tool once, as below. Th
 
 `c2pa-check` is open source (MIT or Apache-2.0) and made by c2pa.design. The skill is tested on version 0.6.3, [published on 9 Nov 2026 as a GitHub release](https://github.com/c2pa-design/c2pa-check/releases/tag/v0.6.3). Each archive holds one file, the `c2pa-check` program.
 
+Install version 0.6.3 as the [`c2pa-check` README](https://github.com/c2pa-design/c2pa-check) says. If you download an archive from the release, check its SHA-256 against the table below before you use it. If it does not match, stop. Afterwards, `c2pa-check --version` should print 0.6.3.
+
 The SHA-256 checksums below are the ones in the release's SHA256SUMS file. We checked the macOS Apple silicon one ourselves on 4 Dec 2026.
 
 | Platform | File | SHA-256 |
@@ -87,28 +89,9 @@ The SHA-256 checksums below are the ones in the release's SHA256SUMS file. We ch
 | Linux, x86-64 | `c2pa-check-x86_64-unknown-linux-musl.tar.gz` | `a8f8b235f91a58aab869272609492b6b2f883e055c2aef9fd8983c6f88ba1fac` |
 | Windows, x86-64 | `c2pa-check-x86_64-pc-windows-msvc.zip` | `b7538ffc537017696921ecfb3048a53f195d827b6c7f1375fc70acbda2ba48d9` |
 
-On macOS and Linux, run the commands below. On Linux, use `sha256sum` in place of `shasum -a 256`.
-
-```bash
-F=c2pa-check-aarch64-apple-darwin.tar.gz   # your platform's file, from the table
-curl -LO "https://github.com/c2pa-design/c2pa-check/releases/download/v0.6.3/$F"
-shasum -a 256 "$F"                         # must match the table; if not, stop
-tar xzf "$F"                               # gives one file, c2pa-check
-mv c2pa-check /usr/local/bin/              # or any folder on your PATH
-c2pa-check --version                       # 0.6.3
-```
-
-On Windows, download the zip and check it against the table with `certutil -hashfile <file> SHA256`. Then unzip it and put the program on your PATH.
-
 ### `markproof` (optional)
 
-`markproof` checks what a running endpoint returns. It is open source (Apache-2.0): [github.com/Tippel-AI/markproof](https://github.com/Tippel-AI/markproof). It had no release as of 24 Nov 2026, so we pin it to a commit; the commit hash fixes the exact source. It needs Python 3.11 or later and goes in its own virtual environment:
-
-```bash
-python3 -m venv ~/.markproof
-~/.markproof/bin/pip install "git+https://github.com/Tippel-AI/markproof@2966ded11e5ff8f69742ec9cc1e8a47fb0133741"
-export PATH="$HOME/.markproof/bin:$PATH"   # add to your shell profile, so the agent finds markproof
-```
+`markproof` checks what a running endpoint returns. It is open source (Apache-2.0). It had no release as of 24 Nov 2026, so we pin it to the commit we tested; the commit hash fixes the exact source. Install it as its [README](https://github.com/Tippel-AI/markproof) says, from commit `2966ded11e5ff8f69742ec9cc1e8a47fb0133741`. It needs Python 3.11 or later and must be on your PATH, so the agent finds it.
 
 ## Which models
 
