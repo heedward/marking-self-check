@@ -3,7 +3,7 @@ name: marking-self-check
 description: Fill in Heedward's marking self-check worksheet for one AI output feature in this codebase, for EU AI Act Article 50(2) marking of AI-generated images, audio, video or text. Finds where content is generated and by which model vendor, what the pipeline does to it afterwards, runs open-source C2PA checks offline, and writes a sourced record that leads with the result, then covers scope, the marks and who applies them, survival through the pipeline, how people can check origin, and each code of practice measure as met, gap or not checked. Use when asked whether AI output keeps its C2PA metadata or watermark (SynthID and others), to document Article 50 marking, or to answer a customer questionnaire about AI-generated content. Reports what tools return; never gives legal conclusions.
 metadata:
   author: Heedward
-  version: "0.2.2"
+  version: "0.2.3"
   checked-against: "AI Act Article 50(2); Code of Practice on Transparency of AI-generated Content, Section 1 (10 Jun 2026); Commission guidelines C(2026) 7702 final (5 Nov 2026)"
 ---
 
@@ -197,7 +197,7 @@ Contact: hello@heedward.com. How Heedward handles what is sent: heedward.com/pri
 
 ## Versions
 
-Worksheet version 0.2, 30 November 2026; skill version 0.2.2, 4 December 2026. Written against the texts named
+Worksheet version 0.2, 30 November 2026; skill version 0.2.3, 4 December 2026. Written against the texts named
 in [references/sources.md](references/sources.md). If either text has changed since, say so
 to the user.
 

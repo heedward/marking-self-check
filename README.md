@@ -124,6 +124,16 @@ and ask what the form is missing. Our review is not an audit, a certification, a
 or legal advice; please do not cite it as a Heedward review of your compliance. Send it to hello@heedward.com. How we handle what you send is on our privacy page,
 heedward.com/privacy.
 
+**In the skill's results.** The skill adds this offer, a promotion of our own service, to
+its results in two places:
+
+- the end of the sheet it writes: the paragraph "A second pair of eyes", with
+  hello@heedward.com. It is part of the worksheet template, so a sheet filled in by hand
+  has it too. You can delete it; the skill works the same without it;
+- its closing message to you, once, with that address and our privacy page.
+
+There are no affiliate links.
+
 ## Licence
 
 - **The agent skill** (`skills/`) and the plugin manifests are under the MIT licence, in `LICENSE`. The skill keeps its own copy of the worksheet inside `skills/`, so that copy comes with the skill, under MIT.
