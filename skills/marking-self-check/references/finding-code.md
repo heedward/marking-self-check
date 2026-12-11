@@ -8,17 +8,18 @@ Confirm every hit by reading the code around it. Record file and line.
 | Vendor or library | Patterns |
 |---|---|
 | OpenAI | `images.generate`, `images.edit`, `gpt-image`, `dall-e`, `chat.completions.create`, `responses.create`, `audio.speech.create` |
-| Azure OpenAI | `AzureOpenAI`, `openai.azure.com` |
+| Azure OpenAI | `AzureOpenAI`, `openai.azure` |
 | Google | `generateContent`, `generate_content`, `generate_images`, `imagen`, `gemini-`, `veo`, `@google/genai`, `google.genai`, `vertexai` |
 | Anthropic | `messages.create`, `claude-` |
 | AWS Bedrock | `InvokeModel`, `bedrock-runtime`, `converse`, `titan-image`, `nova-canvas`, `nova-reel`, `stability.` |
 | Vercel AI SDK | `generateText`, `streamText`, `generateObject`, `generateImage`, `experimental_generateImage`, `generateSpeech` |
 | LangChain, LlamaIndex | `ChatOpenAI`, `ChatAnthropic`, `ChatGoogleGenerativeAI`, `.invoke(`, `.complete(` |
-| Hosted open models | `replicate.run`, `fal.subscribe`, `fal.run`, `together`, `InferenceClient`, `stability.ai`, `elevenlabs`, `text_to_speech` |
+| Hosted open models | `replicate.run(`, `fal.subscribe(`, `fal.run(`, `together`, `InferenceClient`, `stability`, `elevenlabs`, `text_to_speech` |
 | Self-hosted | `diffusers`, `StableDiffusion`, `FluxPipeline`, `transformers`, `pipeline(`, `vllm`, `ollama`, `llama.cpp` |
 
-Also look at environment and config files for model ids and endpoints, and at queue or
-job handlers that call a model outside the request path.
+Also look for model ids and endpoints outside the request code, and at queue or job
+handlers that call a model outside the request path. Do not open files that hold keys or
+passwords.
 
 ## Transforms
 

@@ -232,12 +232,12 @@ our own test, one image read *invalid* in two tools and *trusted* in a third.
 *This is a technical reading of the file, not a legal finding. "Not found" does not mean
 the content was not made with AI.*
 
-**Tools you can use, all free** (as of 24 Nov 2026; check their own pages):
+**Tools you can use, all free** (as of 24 Nov 2026):
 
 | Case | Tool | Note |
 |---|---|---|
-| Signed metadata in files or at a URL | `c2pa-check` (github.com/c2pa-design/c2pa-check) or `c2patool` (Content Authenticity Initiative) | Run `c2pa-check` with `--offline`, so it sends nothing. It reports the trust list snapshot it used |
-| Your live endpoint, as a user receives the output | `markproof` (github.com/Tippel-AI/markproof) | Unreleased at the time of writing. Writes a report that can be signed |
+| Signed metadata in files or at a URL | `c2pa-check` (open source) or `c2patool` (Content Authenticity Initiative) | Run `c2pa-check` with `--offline`, so it sends nothing. It reports the trust list snapshot it used |
+| Your live endpoint, as a user receives the output | `markproof` (open source) | Unreleased at the time of writing. Writes a report that can be signed |
 | A vendor's watermark | The vendor's own detector | Some run only as an online service: uploading a sample sends it to the vendor. Use samples you are allowed to share |
 | Text watermarks | Only the holder of the watermark key can check them | If that is your vendor, write down what they tell you, and when |
 

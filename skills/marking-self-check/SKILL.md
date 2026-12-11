@@ -141,8 +141,8 @@ step 2, `tools.md` in step 4.
    in [references/tools.md](references/tools.md). Record in §3.2: the tool and its
    version, the trust list version it reports, the status and any error codes word for
    word, the file's sha256 and the date. If `c2pa-check` is not installed, do not install
-   it: ask the user to do the one-time set-up in the README, or use `c2patool` if it is
-   there and record its version.
+   it: ask the user to set it up once themselves, or use `c2patool` if it is there and
+   record its version.
 4. **Watermarks.** Only the vendor's own detector can read most of them. If it is an online
    service, tell the user that using it uploads the file to the vendor, and let them do it
    and paste the answer. Record it word for word, with the date.
@@ -197,7 +197,7 @@ Contact: hello@heedward.com. How Heedward handles what is sent: heedward.com/pri
 
 ## Versions
 
-Worksheet version 0.2, 30 November 2026; skill version 0.2.3, 4 December 2026. Written against the texts named
+Worksheet version 0.2, 30 November 2026; skill version 0.2.4, 11 December 2026. Written against the texts named
 in [references/sources.md](references/sources.md). If either text has changed since, say so
 to the user.
 
