@@ -50,8 +50,7 @@ Or copy the folder yourself:
 - *Claude Code, all projects:* copy it to `~/.claude/skills/`. If an earlier version is
   there, replace it: Claude Code uses your own copy before a project's.
 - *Cline, all projects:* copy it to `~/.agents/skills/` or `~/.cline/skills/`; it then
-  shows under Customize → Skills → Installed. Cline also reads a project's
-  `.clinerules/skills/`, `.cline/skills/` and `.agents/skills/`. (Checked on Cline 4.1.27.)
+  shows under Customize → Skills → Installed. (Checked on Cline 4.1.27.)
   In our test with a local model, Cline listed the skill but did not offer it to the model;
   if the skill does not load, use way 2 below.
 - *Other agents that read `SKILL.md`:* put the folder where your agent looks for skills;
@@ -137,7 +136,7 @@ There are no affiliate links.
 ## Licence
 
 - **The agent skill** (`skills/`) and the plugin manifests are under the MIT licence, in `LICENSE`. The skill keeps its own copy of the worksheet inside `skills/`, so that copy comes with the skill, under MIT.
-- **The worksheet and the worked example** (`worksheet/`) and this README are under CC BY 4.0, in `LICENSE-CC-BY-4.0.md`. You may share and adapt them for any purpose, including commercially, if you give appropriate credit to "Heedward", link to the licence and say whether you changed them.
+- **The worksheet and the worked example** (`worksheet/`) and this README are under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. You may share and adapt them for any purpose, including commercially, if you give appropriate credit to "Heedward", link to the licence and say whether you changed them.
 
 ## Keeping it current
 
